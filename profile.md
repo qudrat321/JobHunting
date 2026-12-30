@@ -8,4 +8,4 @@ My profile
 • Experience: Junior AI/ML Engineer since April 2026, AI/ML Engineer Intern October 2025 to April 2026
 • Education: BS Software Engineering, 2025
 • Certifications: Azure AI-900, NAVTTC AI/ML
-.Currently working as Junior Executive at NADR
+.Currently working as Junior Executive at NADRA 
