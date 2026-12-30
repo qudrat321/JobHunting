@@ -1,11 +1,10 @@
-# My profile (sample: replace with your own)
+# My profile
 
-This repo is public, so do not put your phone number, email or home address here.
-
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
-- Languages: Urdu, English
+- Name: Qudrat Ullah
+- City: Peshawar, Pakistan (looking for remote work)
+- Looking for: junior AI/ML, data engineering or software engineering jobs
+- Skills: Python, machine learning, data pipelines, automation (n8n, Playwright), Claude API, Qdrant, Google Sheets and Gmail APIs, FastAPI (learning)
+- Projects: an automated job-hunting and application pipeline built with n8n
+- Experience: Junior AI/ML Engineer since April 2026, AI/ML Engineer Intern October 2025 to April 2026
+- Education: BS Software Engineering, 2025
+- Certifications: Azure AI-900, NAVTTC AI/ML
